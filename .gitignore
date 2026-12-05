@@ -1,0 +1,8 @@
+# Temporary & runtime directories
+node_modules/
+server/bin/
+server/tmp/
+server/cookies.txt
+.env
+.DS_Store
+Thumbs.db

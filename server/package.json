@@ -1,0 +1,13 @@
+{
+  "name": "yt-converter-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "setup-tools": "node setup-tools.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
